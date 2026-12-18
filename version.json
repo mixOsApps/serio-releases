@@ -1,7 +1,7 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.10.0",
-    "apkUrl":  "https://github.com/mixOsApps/serio-releases/releases/download/v1.10.0/serio-1.10.0.apk",
-    "releaseNotes":  "Updates show their progress on screen (Background or Cancel), never download the same version twice, and only install when you tap Install.",
+    "versionCode":  7,
+    "versionName":  "1.11.0",
+    "apkUrl":  "https://github.com/mixOsApps/serio-releases/releases/download/v1.11.0/serio-1.11.0.apk",
+    "releaseNotes":  "Weekly stats on Stats, a new Anime tab, Settings from the gear, a floating Now-watching stack, and your own 1-10 ratings sent to TMDB and Simkl.",
     "forceUpdate":  false
 }
