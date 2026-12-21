@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.11.0",
-    "apkUrl":  "https://github.com/mixOsApps/serio-releases/releases/download/v1.11.0/serio-1.11.0.apk",
-    "releaseNotes":  "Weekly stats on Stats, a new Anime tab, Settings from the gear, a floating Now-watching stack, and your own 1-10 ratings sent to TMDB and Simkl.",
+    "versionCode":  8,
+    "versionName":  "1.11.1",
+    "apkUrl":  "https://github.com/mixOsApps/serio-releases/releases/download/v1.11.1/serio-1.11.1.apk",
+    "releaseNotes":  "Library updates: newer Kotlin, Compose and image loading under the hood; no changes to how the app works.",
     "forceUpdate":  false
 }
