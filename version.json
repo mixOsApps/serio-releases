@@ -1,7 +1,7 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.11.1",
-    "apkUrl":  "https://github.com/mixOsApps/serio-releases/releases/download/v1.11.1/serio-1.11.1.apk",
-    "releaseNotes":  "Library updates: newer Kotlin, Compose and image loading under the hood; no changes to how the app works.",
+    "versionCode":  9,
+    "versionName":  "1.12.0",
+    "apkUrl":  "https://github.com/mixOsApps/serio-releases/releases/download/v1.12.0/serio-1.12.0.apk",
+    "releaseNotes":  "New AI Movies tab: paste or share a link, or search by title, and keep track of what you watched. Continue watching is now inside Watchlist, and Stats shows your AI movies.",
     "forceUpdate":  false
 }
